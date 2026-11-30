@@ -660,6 +660,112 @@ body {
 .publication-links a:hover {
   color: #b77b82;
 }
+
+/* =========================
+   CONTACT
+   ========================= */
+
+.contact-grid {
+  max-width: 950px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+
+  padding-top: 10px;
+}
+
+.contact-column h2 {
+  margin-bottom: 32px;
+
+  color: #722f37;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+
+/* Contact details */
+
+.contact-item {
+  margin-bottom: 32px;
+}
+
+.contact-label {
+  margin-bottom: 7px;
+
+  color: #b77b82;
+
+  font-size: 0.75rem;
+  font-weight: 600;
+
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.contact-item a {
+  color: #5f5053;
+
+  font-size: 1rem;
+  text-decoration: none;
+
+  border-bottom: 1px solid #dfc5c2;
+
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.contact-item a:hover {
+  color: #722f37;
+  border-color: #722f37;
+}
+
+.contact-item address {
+  color: #5f5053;
+
+  font-size: 1rem;
+  font-style: normal;
+
+  line-height: 1.8;
+}
+
+
+/* Online profiles */
+
+.profile-links {
+  border-top: 1px solid #dfc5c2;
+}
+
+.profile-links a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 17px 2px;
+
+  color: #5f5053;
+
+  border-bottom: 1px solid #eadbd8;
+
+  font-size: 1rem;
+  text-decoration: none;
+
+  transition:
+    color 0.2s ease,
+    padding-left 0.2s ease;
+}
+
+.profile-links a:hover {
+  padding-left: 7px;
+
+  color: #722f37;
+}
+
+.link-arrow {
+  color: #b77b82;
+}
 /* =========================
    FOOTER
    ========================= */
@@ -782,6 +888,11 @@ footer {
 
   .publication-links {
     gap: 14px;
+  }
+
+   contact-grid {
+    grid-template-columns: 1fr;
+    gap: 55px;
   }
 }
 
