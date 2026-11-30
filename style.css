@@ -486,6 +486,61 @@ body {
   letter-spacing: 0.01em;
 }
 /* =========================
+   TEACHING
+   ========================= */
+
+.teaching-list {
+  max-width: 950px;
+
+  border-top: 1px solid #dfc5c2;
+}
+
+.teaching-item {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  gap: 45px;
+
+  padding: 34px 0;
+
+  border-bottom: 1px solid #eadbd8;
+}
+
+.teaching-date {
+  padding-top: 4px;
+
+  color: #b77b82;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.95rem;
+
+  line-height: 1.6;
+}
+
+.teaching-content h2 {
+  margin-bottom: 6px;
+
+  color: #49383c;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+.teaching-content p {
+  color: #66575a;
+
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.teaching-role {
+  margin-bottom: 8px;
+
+  color: #87565d !important;
+
+  font-weight: 500;
+}
+/* =========================
    FOOTER
    ========================= */
 
@@ -572,7 +627,20 @@ footer {
     border-top: 1px solid #dfc5c2;
     border-left: none;
   }
+  .teaching-item {
+    grid-template-columns: 1fr;
+    gap: 8px;
 
+    padding: 28px 0;
+  }
+
+  .teaching-date {
+    font-size: 0.85rem;
+  }
+
+  .teaching-content h2 {
+    font-size: 1.25rem;
+  }
 }
 
 
